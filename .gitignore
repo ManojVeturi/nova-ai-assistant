@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+*.wav
+
+memory/*.db
+
+piper/voices/*.onnx
+piper/voices/*.json
+
+.vscode/
